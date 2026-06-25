@@ -21,8 +21,8 @@ const nome = ['Arroz', 'feijão', 'Creatina', 'Gás', 'Short', 'Camisa', 'Tênis
 let preço = [1, 2, 3, 4, 5, 6, 7, 8]
 let quantidadeVendida = [1, 2, 3, 4, 5, 6, 7, 8]
 
-for(let posPreço in preço) {
-    preço[posPreço] = Math.floor(Math.random * 150 + 1)
+for(let posNum in preço) {
+    preço[posNum] = Math.floor(Math.random * 150 + 1)
 }
 for(let posVendida in quantidadeVendida) {
     quantidadeVendida[posVendida] = Math.floor(Math.random * 300 + 1)

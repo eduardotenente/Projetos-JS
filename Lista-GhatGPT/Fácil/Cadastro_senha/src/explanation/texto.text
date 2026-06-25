@@ -1,0 +1,7 @@
+Permita que o usuário cadastre uma senha com regras mínimas:
+
+Pelo menos 8 caracteres
+Uma letra maiúscula
+Um número
+
+Informe se a senha é válida.
