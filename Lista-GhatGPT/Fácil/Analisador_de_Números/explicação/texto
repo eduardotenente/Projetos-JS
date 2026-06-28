@@ -1,0 +1,9 @@
+Analisador de Números
+
+Receba vários números até que seja digitado zero. Ao final informe:
+
+Soma dos números
+Maior número
+Menor número
+Média dos valores
+Quantidade de números digitados
