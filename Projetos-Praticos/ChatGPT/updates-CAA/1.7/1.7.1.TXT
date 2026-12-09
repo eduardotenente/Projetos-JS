@@ -1,0 +1,10 @@
+UPDATES NOTES 1.7.1:
+
+	- Criar o sistema da seção de resumo.
+	Exibir o nome, preço, quantidade, total e
+	subtotal;
+
+	- Aprender a exibir DOM em uma tabela;
+
+	- Adicionar evento de pagar. As informações
+	devem ser repassadas para a seção de detalhes;

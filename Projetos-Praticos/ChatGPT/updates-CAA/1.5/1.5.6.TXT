@@ -1,0 +1,12 @@
+UPDATES NOTES 1.5.6:
+
+	- Aprender ES Modules e exportar variáveis:
+		1. Exportar ProductSelected para 
+		productValue.js e select.js;
+		2. Exportar o objeto referente ao 
+		produto selecionado (nome, preço,
+		imagem) para select.js;
+		
+
+Obs: Use apoio de IA caso não consiga fazer funcionar corretamente. 
+	No entanto, aprenda a forma correta, não apenas copie.

@@ -1,0 +1,7 @@
+UPDATES NOTES 1.7: 
+(FOCO: SISTEMA)
+
+	- Criação do sistema de desconto;
+
+	- Exportar os dados necessários para a
+	proxima seção;

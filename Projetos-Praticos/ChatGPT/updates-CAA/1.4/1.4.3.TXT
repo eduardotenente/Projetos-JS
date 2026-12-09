@@ -1,0 +1,8 @@
+UPDATE NOTE 1.4.3:
+
+	- Aplicar CSS na seção de boas vindas;
+
+	- Configurar o CSS da seção de produtos e
+	adicionar diálogo (escondido, html e css)
+	caso nenhum produto tenha sido escolhido
+	pelo usuário ao apertar o botão "Escolher";

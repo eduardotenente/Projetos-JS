@@ -1,0 +1,8 @@
+UPDATES NOTES 1.7.3:
+	
+	- Fazer a seção de fluxo aparecer APÓS
+	O PAGAMENTO;
+
+	- Adicionar código que limpe todas as seções 
+	para pagar novamente sem recarregar a 
+	página; 

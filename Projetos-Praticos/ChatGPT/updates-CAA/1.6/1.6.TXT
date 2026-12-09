@@ -1,0 +1,9 @@
+UPDATES NOTES 1.6:
+
+	- Criar o design da seção de Produto Selecionado
+	para a versão PC;
+
+	- Criar também para a versão mobile;
+	
+	
+	

@@ -1,0 +1,9 @@
+UPDATE NOTE 1.5: 
+
+	- Pensar e criar um design para a página inicial,
+	podendo ter ajuda de IA na criação do site como
+	um todo;
+
+	- Criar a estrutura no HTML da página inicial;
+
+	- Criar o CSS Inteiro da página inicial; 

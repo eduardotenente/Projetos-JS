@@ -1,0 +1,6 @@
+UPDATES NOTES 1.7.2:
+
+	- Criar o sistema da seção de detalhes;
+
+	- Informações customizadas devem ser
+	exibidas APENAS APÓS O PAGAMENTO;

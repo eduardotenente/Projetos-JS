@@ -1,0 +1,6 @@
+UPDATES NOTES 1.6.2:
+	
+	- Exibir o produto escolhido no site contendo
+	preço, nome e a imagem do produto dinâmicamente;
+
+	- Exporte a quantidade do item para as outras seções;

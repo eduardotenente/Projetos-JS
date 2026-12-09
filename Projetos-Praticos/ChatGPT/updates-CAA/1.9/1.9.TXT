@@ -1,0 +1,9 @@
+UPDATES NOTES 1.9:
+(FOCO EM MOBILE)
+
+	- PÁGINA COMPRA REALIZADA:
+	   1. Reconfigurar os elementos através de JS 
+	      e HTML;
+	   2. Criar CSS da página de compra realizada;
+
+	

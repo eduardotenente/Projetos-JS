@@ -1,0 +1,8 @@
+UPDATE NOTES 1.5.2:
+
+	- Adicionar animação ao trocar de página
+	 entre os sites;
+	
+	- Aprender modularização em JavaScript
+	para iniciar o sistema exportando e importando
+	dados;

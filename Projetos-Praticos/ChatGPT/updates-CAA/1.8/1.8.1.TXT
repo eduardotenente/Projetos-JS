@@ -1,0 +1,6 @@
+UPDATES NOTES 1.8.1:
+
+	- Criar o CSS da seção de resumo;
+
+	- Criar um pop-up de "Compra Realizada" 
+	após clicar em PAGAR;

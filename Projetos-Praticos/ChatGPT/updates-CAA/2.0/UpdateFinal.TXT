@@ -1,0 +1,6 @@
+UPDATES NOTES 2.0 (Update Final):
+(FOCO EM JS)
+
+	- Otimizar e encurtar todos os códigos JS
+	que forem possíveis, revisar o código com ajuda
+	de IA;

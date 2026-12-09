@@ -1,0 +1,6 @@
+UPDATES NOTES 1.8:
+(FOCO NO DESIGN)
+
+	- Criar o CSS da seção de desconto;
+	
+	- Fazer a Aside default de cada seção desaparecer;

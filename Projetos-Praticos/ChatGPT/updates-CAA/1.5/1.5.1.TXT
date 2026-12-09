@@ -1,0 +1,13 @@
+UPDATE NOTE 1.5.1: 
+
+	- Adicionar animações na página inicial,
+	podendo ter ajuda de IA;
+
+	- Guardar animações padrões para
+	utilização na página de compra, como
+	"entradas de elemento", "saída de
+	elementos", "hover";
+
+	- Guarde animações de scroll e 
+	surgimento de elementos para 
+	a versão mobile;

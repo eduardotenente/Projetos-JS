@@ -1,0 +1,6 @@
+UPDATE NOTES 1.9.1: 
+
+	- Update Geral para a versão mobile;
+
+	- Corrigir e solucionar cada elemento que 
+	não esteja correspondendo bem às telas pequenas;

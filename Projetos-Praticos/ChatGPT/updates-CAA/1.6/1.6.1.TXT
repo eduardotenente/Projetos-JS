@@ -1,0 +1,8 @@
+UPDATE NOTES 1.6.1:
+
+	- Exportar o produto escolhido para a 
+	seção de "Produto Selecionado" através
+	do JS;
+
+	- Adicionar código para guardar a imagem,
+	preço e nome do produto (Objeto);

@@ -1,0 +1,8 @@
+UPDATES NOTES 1.5.5: 
+
+	- Adicionar pop-up ao não ter escolhido
+	um produto e clicado no botão;
+		1. Tags HTML abaixo de header;
+		2. CSS no pop-up
+		3. JS para fazer aparecer e desaparecer
+		(use a mesma classe modal-hidden);
